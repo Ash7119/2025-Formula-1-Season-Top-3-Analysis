@@ -39,6 +39,26 @@ These sources helped me in conducting this project:
 - https://formula1math.substack.com/p/a-deep-dive-into-tyre-degradation
 - https://medium.com/towards-formula-1-analysis/analyzing-formula-1-data-using-python-2021-abu-dhabi-gp-minisector-comparison-3d72aa39e5e8
 
+## Visualizations
+Here are the type of visualizations utilized for each analysis:
+1. Season Overview:
+- Championship Standings: The final rankings of the 2025 season, ordered in the same fashion as an F1 podium. Each card telling the drivers final position, number of wins and podiums of the season. It also displays the points gap between the drivers.
+- Points Progression: A line graph showing how the drivers progressed throughout the season.
+- Race Finishing Positions: A heatmap showing the drivers final race position after each round throughout the season.
+- H2H Stats: A table comparing each drivers wins, podiums and poles.
+- Average Qualifying & Average Race Positions: A bar graph and table displaying each drivers average race and qualifying positions.
+
+2. Qualifying Analysis:
+- Delta Time Chart: Comparing the drivers' fastest lap times in qualifying sessions. This analysis is acompanied by a speed, throttle, brake and delta panel to provide a comprehensive view of the drivers' performance during qualifying sessions.
+- Minisector Plot: A plot of the circuit where it displays the drivers dominance in deifferent parts of the track, showing which driver was faster in each sector of the circuit.
+
+3. Race Analysis:
+- Tyre Strategy Analysis: A bar chart showing the tyre strategy of each driver during the race, including the type of tyre used and the lap on which they were used.
+- Degradation Analysis: A line plot showing the degradation of the tyres over the course of the race.
+- Lap Time Scatter Plot: A scatter plot of the lap times of each driver during the race, with the x-axis representing the lap number and the y-axis representing the lap time grouped by tyre compound. This plot can be used to identify trends in the drivers' performance throughout the race.
+- Lap Time Violin PLot: A violin plot of the lap times of each driver during the race, with the x-axis representing the driver and the y-axis representing the lap time grouped by tyre compound. This plot can be used to identify trends in the drivers' performance throughout the race.
+- Race Pace Comparision: A box plot comparing the race pace of the drivers.
+
 ## Demo
 https://github.com/user-attachments/assets/f83b96a1-ef23-4b78-8e28-5332ce0b2af2
 
